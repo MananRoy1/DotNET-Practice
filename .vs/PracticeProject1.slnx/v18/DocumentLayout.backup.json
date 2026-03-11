@@ -1,0 +1,632 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\dtos\\owner\\ownerbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\dtos\\owner\\ownerbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\dtos\\owner\\ownerturfdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\dtos\\owner\\ownerturfdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\controllers\\turfscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\controllers\\turfscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\services\\turfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\services\\turfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\dtos\\turf\\updateturfdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\dtos\\turf\\updateturfdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\helpers\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\helpers\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\helpers\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\helpers\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\dtos\\turf\\turfquerydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\dtos\\turf\\turfquerydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\dtos\\turf\\turfresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\dtos\\turf\\turfresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\practiceproject1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\practiceproject1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\dtos\\review\\reviewresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\dtos\\review\\reviewresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\migrations\\20260309084918_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\migrations\\20260309084918_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\dtos\\booking\\bookingresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\dtos\\booking\\bookingresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\dtos\\booking\\createbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\dtos\\booking\\createbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\services\\slotservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\services\\slotservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\dtos\\slot\\slotresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\dtos\\slot\\slotresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\dtos\\slot\\createslotdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\dtos\\slot\\createslotdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\dtos\\turf\\createturfdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\dtos\\turf\\createturfdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\models\\turf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\models\\turf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\models\\slot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\models\\slot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|c:\\users\\mansi\\source\\repos\\practiceproject1\\practiceproject1\\dtos\\review\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0452072-344A-1266-04A6-FD9D5C839E9D}|PracticeProject1\\PracticeProject1.csproj|solutionrelative:practiceproject1\\dtos\\review\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OwnerBookingDto.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Owner\\OwnerBookingDto.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\DTOs\\Owner\\OwnerBookingDto.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Owner\\OwnerBookingDto.cs",
+              "RelativeToolTip": "PracticeProject1\\DTOs\\Owner\\OwnerBookingDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T13:59:52.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OwnerTurfDto.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Owner\\OwnerTurfDto.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\DTOs\\Owner\\OwnerTurfDto.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Owner\\OwnerTurfDto.cs",
+              "RelativeToolTip": "PracticeProject1\\DTOs\\Owner\\OwnerTurfDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T13:58:47.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Helpers\\PagedResult.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Helpers\\PagedResult.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Helpers\\PagedResult.cs",
+              "RelativeToolTip": "PracticeProject1\\Helpers\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T10:44:27.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TurfQueryDto.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Turf\\TurfQueryDto.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\DTOs\\Turf\\TurfQueryDto.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Turf\\TurfQueryDto.cs",
+              "RelativeToolTip": "PracticeProject1\\DTOs\\Turf\\TurfQueryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T10:42:28.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReviewsController.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Controllers\\ReviewsController.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Controllers\\ReviewsController.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Controllers\\ReviewsController.cs",
+              "RelativeToolTip": "PracticeProject1\\Controllers\\ReviewsController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T11:41:52.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JwtTokenGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Helpers\\JwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Helpers\\JwtTokenGenerator.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Helpers\\JwtTokenGenerator.cs",
+              "RelativeToolTip": "PracticeProject1\\Helpers\\JwtTokenGenerator.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwBgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:49:39.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateTurfDto.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Turf\\UpdateTurfDto.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\DTOs\\Turf\\UpdateTurfDto.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Turf\\UpdateTurfDto.cs",
+              "RelativeToolTip": "PracticeProject1\\DTOs\\Turf\\UpdateTurfDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:23:28.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TurfService.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Services\\TurfService.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Services\\TurfService.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Services\\TurfService.cs",
+              "RelativeToolTip": "PracticeProject1\\Services\\TurfService.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAiwIkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T08:30:05.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TurfsController.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Controllers\\TurfsController.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Controllers\\TurfsController.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Controllers\\TurfsController.cs",
+              "RelativeToolTip": "PracticeProject1\\Controllers\\TurfsController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwDMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T08:10:24.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReviewService.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Services\\ReviewService.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Services\\ReviewService.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Services\\ReviewService.cs",
+              "RelativeToolTip": "PracticeProject1\\Services\\ReviewService.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAcwDgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T11:33:42.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PracticeProject1.csproj",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\PracticeProject1.csproj",
+              "RelativeDocumentMoniker": "PracticeProject1\\PracticeProject1.csproj",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\PracticeProject1.csproj",
+              "RelativeToolTip": "PracticeProject1\\PracticeProject1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-06T10:50:19.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Models\\Booking.cs",
+              "RelativeToolTip": "PracticeProject1\\Models\\Booking.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:59:13.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "PracticeProject1\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:21:05.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TurfResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Turf\\TurfResponseDto.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\DTOs\\Turf\\TurfResponseDto.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Turf\\TurfResponseDto.cs",
+              "RelativeToolTip": "PracticeProject1\\DTOs\\Turf\\TurfResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:23:41.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Models\\User.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Models\\User.cs",
+              "RelativeToolTip": "PracticeProject1\\Models\\User.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:29:24.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ReviewResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Review\\ReviewResponseDto.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\DTOs\\Review\\ReviewResponseDto.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Review\\ReviewResponseDto.cs",
+              "RelativeToolTip": "PracticeProject1\\DTOs\\Review\\ReviewResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T11:31:06.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CreateSlotDto.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Slot\\CreateSlotDto.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\DTOs\\Slot\\CreateSlotDto.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Slot\\CreateSlotDto.cs",
+              "RelativeToolTip": "PracticeProject1\\DTOs\\Slot\\CreateSlotDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T08:24:06.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Services\\AuthService.cs",
+              "RelativeToolTip": "PracticeProject1\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:50:41.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Program.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Program.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Program.cs",
+              "RelativeToolTip": "PracticeProject1\\Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAkwDMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T03:39:49.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "PracticeProject1\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "PracticeProject1\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-09T07:05:36.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Services\\BookingService.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Services\\BookingService.cs",
+              "RelativeToolTip": "PracticeProject1\\Services\\BookingService.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T09:02:42.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Controllers\\BookingsController.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "PracticeProject1\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBkAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:53:41.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "PracticeProject1\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T05:16:39.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260309084918_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Migrations\\20260309084918_InitialCreate.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Migrations\\20260309084918_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Migrations\\20260309084918_InitialCreate.cs",
+              "RelativeToolTip": "PracticeProject1\\Migrations\\20260309084918_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBMAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T08:49:19.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\appsettings.json",
+              "RelativeDocumentMoniker": "PracticeProject1\\appsettings.json",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\appsettings.json",
+              "RelativeToolTip": "PracticeProject1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-06T11:46:24.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SlotResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Slot\\SlotResponseDto.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\DTOs\\Slot\\SlotResponseDto.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Slot\\SlotResponseDto.cs",
+              "RelativeToolTip": "PracticeProject1\\DTOs\\Slot\\SlotResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T08:26:19.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SlotService.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Services\\SlotService.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Services\\SlotService.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Services\\SlotService.cs",
+              "RelativeToolTip": "PracticeProject1\\Services\\SlotService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAEBdwEEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T08:27:35.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BookingResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Booking\\BookingResponseDto.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\DTOs\\Booking\\BookingResponseDto.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Booking\\BookingResponseDto.cs",
+              "RelativeToolTip": "PracticeProject1\\DTOs\\Booking\\BookingResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:26:38.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreateBookingDto.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Booking\\CreateBookingDto.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\DTOs\\Booking\\CreateBookingDto.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Booking\\CreateBookingDto.cs",
+              "RelativeToolTip": "PracticeProject1\\DTOs\\Booking\\CreateBookingDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:26:00.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Turf.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Models\\Turf.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Models\\Turf.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Models\\Turf.cs",
+              "RelativeToolTip": "PracticeProject1\\Models\\Turf.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:46:28.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CreateTurfDto.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Turf\\CreateTurfDto.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\DTOs\\Turf\\CreateTurfDto.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Turf\\CreateTurfDto.cs",
+              "RelativeToolTip": "PracticeProject1\\DTOs\\Turf\\CreateTurfDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:23:18.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "PracticeProject1\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T06:51:48.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "PracticeProject1\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:21:20.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Slot.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Models\\Slot.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Models\\Slot.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Models\\Slot.cs",
+              "RelativeToolTip": "PracticeProject1\\Models\\Slot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:58:52.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\Models\\Review.cs",
+              "RelativeToolTip": "PracticeProject1\\Models\\Review.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:59:34.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CreateReviewDto.cs",
+              "DocumentMoniker": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Review\\CreateReviewDto.cs",
+              "RelativeDocumentMoniker": "PracticeProject1\\DTOs\\Review\\CreateReviewDto.cs",
+              "ToolTip": "C:\\Users\\mansi\\source\\repos\\PracticeProject1\\PracticeProject1\\DTOs\\Review\\CreateReviewDto.cs",
+              "RelativeToolTip": "PracticeProject1\\DTOs\\Review\\CreateReviewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:27:24.917Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
